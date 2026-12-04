@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build / packaging
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/
+
+# Local artifacts
+*.zip
